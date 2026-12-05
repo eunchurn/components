@@ -148,7 +148,7 @@ importers:
         version: 6.0.0(@next/eslint-plugin-next@14.2.35)(eslint@8.57.0)(jest@29.7.0(@types/node@26.6.5)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@swc/core@1.16.20)(@types/node@26.6.5)(typescript@5.9.3)))(prettier@3.3.3)(typescript@5.9.3)(vitest@3.2.4(@types/node@26.6.5)(jiti@1.21.6)(jsdom@20.0.3)(less@4.2.0)(lightningcss@1.33.0)(sass@1.77.8)(stylus@0.62.0)(terser@5.31.6)(yaml@2.6.1))
       eslint-config-prettier:
         specifier: ^10.0.0
-        version: 10.1.8(eslint@8.57.0)
+        version: 10.1.9(eslint@8.57.0)
       eslint-config-turbo:
         specifier: ^2.0.0
         version: 2.11.10(eslint@8.57.0)(turbo@2.11.13)
@@ -4510,8 +4510,8 @@ packages:
     engines: {node: '>=6.0'}
     hasBin: true
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -13024,7 +13024,7 @@ snapshots:
     optionalDependencies:
       source-map: 0.6.1
 
-  eslint-config-prettier@10.1.8(eslint@8.57.0):
+  eslint-config-prettier@10.1.9(eslint@8.57.0):
     dependencies:
       eslint: 8.57.0
 
