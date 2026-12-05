@@ -27,7 +27,7 @@
     "@types/react-dom": "18.3.7",
     "@types/styled-components": "5.1.36",
     "jest-environment-jsdom": "29.7.0",
-    "jest-styled-components": "7.4.0",
+    "jest-styled-components": "7.4.1",
     "commit-and-tag-version": "9.6.0",
     "ts-node": "10.9.2",
     "tsup": "^8.2.4",
