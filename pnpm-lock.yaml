@@ -195,8 +195,8 @@ importers:
         specifier: 16.0.0
         version: 16.0.0
       jest-styled-components:
-        specifier: 7.4.0
-        version: 7.4.0(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+        specifier: 7.4.1
+        version: 7.4.1(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -484,8 +484,8 @@ importers:
         specifier: 29.7.0
         version: 29.7.0
       jest-styled-components:
-        specifier: 7.4.0
-        version: 7.4.0(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+        specifier: 7.4.1
+        version: 7.4.1(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       ts-node:
         specifier: 10.9.2
         version: 10.9.2(@swc/core@1.16.20)(@types/node@26.6.5)(typescript@5.9.3)
@@ -5695,8 +5695,8 @@ packages:
     resolution: {integrity: sha512-Rm0BMWtxBcioHr1/OX5YCP8Uov4riHvKPknOGs804Zg9JGZgmIBkbtlxJC/7Z4msKYVbIJtfU+tKb8xlYNfdkw==}
     engines: {node: ^14.15.0 || ^16.10.0 || >=18.0.0}
 
-  jest-styled-components@7.4.0:
-    resolution: {integrity: sha512-VUkStCEG3ewwBTADMT9VyrZ5Pi5oPAzufcafyK6zREFeMv0fcU2LdYFpM5RZm78IrU+Fi6DhD+NVeiurVe3LKQ==}
+  jest-styled-components@7.4.1:
+    resolution: {integrity: sha512-g9XoVjRxAYp2m9U+OgxL3zGy+Cva48SWzV9bsmj+0Bg57PxE5qZwX7jKta3vjKVLjxyGegbwf0hLlvpfHh5UyQ==}
     engines: {node: '>= 12'}
     peerDependencies:
       styled-components: '>= 5'
@@ -14625,7 +14625,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jest-styled-components@7.4.0(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
+  jest-styled-components@7.4.1(styled-components@6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
     dependencies:
       '@adobe/css-tools': 4.4.4
       styled-components: 6.6.0(css-to-react-native@3.2.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
