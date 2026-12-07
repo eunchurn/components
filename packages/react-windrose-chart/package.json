@@ -63,7 +63,7 @@
     "react-dom": ">=18"
   },
   "devDependencies": {
-    "@babel/preset-typescript": "^7.24.7",
+    "@babel/preset-typescript": "^8.0.0",
     "@chromatic-com/storybook": "^5.0.0",
     "@storybook/addon-actions": "9.0.8",
     "@storybook/addon-console": "3.0.0",
