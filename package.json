@@ -20,7 +20,7 @@
     "publish-packages": "turbo run build lint test && changeset version && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.27.7",
+    "@changesets/cli": "^3.0.0",
     "@eunchurn/jestconfig": "workspace:*",
     "jest": "29.7.0",
     "ts-jest": "29.4.15",
