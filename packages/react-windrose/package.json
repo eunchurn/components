@@ -42,7 +42,7 @@
     "react-dom": ">=18"
   },
   "devDependencies": {
-    "@babel/preset-typescript": "^7.24.7",
+    "@babel/preset-typescript": "^8.0.0",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/react": "^16.0.0",
     "@types/node": "22.20.7",
